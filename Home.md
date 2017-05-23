@@ -1,3 +1,5 @@
+# MFEprimer 3.0: PCR Primer Quality Control
+
 The name "MFEprimer" comes from the title of the first paper (2009, Bioinformatics): Multiple Factor Evaluation 
 of the specificity of PCR primers. And both the version 1.0 and version 2.0 (2012, NAR) are only focused on primer
 specificty, leaving dimers and hairpins for users. However, dimers and hairpins are very important factors 
