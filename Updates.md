@@ -1,3 +1,3 @@
 * 2017-05-31
-  1. Bug fixed: multiple output primer align diagram
+  1. Bug fixed: multiple output primer align diagram.
   2. Improved: Output primer Tm and Dg value, assuming they binging their complement sequence.
