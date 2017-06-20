@@ -1,3 +1,6 @@
+* 2017-06-21
+  1. Enhancement: add download link to let users download the complete MFEprimer result in text format (compressed with gzip) which can be opened with "nodepad++" in Windows and Sublimetext in Mac or Linux.
+  2. Bug fixed: Now, the web page will only show the first 100 predict amplicons (if > 100) to avoid server crashed. In some cases, especially when evaluate primers against 16S DNA sequences, probably there will be > 1000 amplicons. **For the whole result, please download the text format**.
 * 2017-06-07
   1. Enhancement: database list view with bootstrap panel.
   2. Enhancement: amplicons highlighted in red are the ones which have thermodynamics features close to the target amplicon and could be probably amplified in the PCR.
