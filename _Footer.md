@@ -1,1 +1,1 @@
-Copyright 2016-2017 Wubin Qu @ iGeneTech Bioscience Co., Ltd.
+Copyright 2016-2017 Wubin Qu <quwubin@gmail.com>
