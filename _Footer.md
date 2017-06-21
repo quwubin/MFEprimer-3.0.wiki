@@ -1,1 +1,1 @@
-Copyright 2016-2017 Wubin Qu <quwubin@gmail.com>
+Copyright 2016-2017 [Wubin Qu](mailto:quwubin@gmail.com)
