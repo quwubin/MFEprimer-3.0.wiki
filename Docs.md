@@ -6,6 +6,6 @@
 
     Wubin Qu<sup>#</sup>, Yang Zhou<sup>#</sup>, Yanchun Zhang, Yiming Lu, Xiaolei Wang, Dongsheng Zhao, Yi Yang and Chenggang Zhang. _**MFEprimer-2.0: A fast thermodynamics-based program for checking PCR primer specificity**_. Nucleic Acids Res. 2012, 40 (W1): W205-W208. ([PDF](http://quwubin.cn/download/QuWB_MFEprimer-2.0_NAR_2012.pdf))
 
-3. The first paper which describe MFEprimer.
+3. The first paper which describes MFEprimer.
 
     Wubin Qu, Zhiyong Shen, Dongsheng Zhao, Yi Yang and Chenggang Zhang. (2009) _**MFEprimer: multiple factor evaluation of the specificity of PCR primers**_. Bioinformatics, 25(2), 276-278. ([PDF](http://quwubin.cn/download/QuWB_2009_MFEprimer_Bioinformatics.pdf))
