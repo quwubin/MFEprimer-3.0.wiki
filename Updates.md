@@ -1,5 +1,6 @@
 * 2017-06-22
   1. Bug fixed: the completed task should not be editable.
+  2. Enhancement: give detailed error information for user input.
 
 * 2017-06-21
   1. Enhancement: add download link to let users download the complete MFEprimer result in text format (compressed with gzip) which can be opened with "nodepad++" in Windows and Sublimetext in Mac or Linux.
