@@ -1,5 +1,5 @@
 #### 2017-06-29
-  1. Enhancement: in addition to [fasta format](https://github.com/quwubin/MFEprimer/wiki/Fasta-Format), input primers now supports sequence-only format. **MFEprimer will add an unique primer name like "p1, p2, etc." to name each primer sequence.**
+  1. Enhancement: in addition to [fasta format](https://github.com/quwubin/MFEprimer/wiki/Fasta-Format), input primers now supports sequence-only format. **MFEprimer will add an unique primer name like "p1, p2, etc." to name each primer sequences.**
 
     Input format 1: fasta format. The main purpose of this format is to help users to name each primers. 
     The characters after ">" is the name of this fasta record.
