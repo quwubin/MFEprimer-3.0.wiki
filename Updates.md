@@ -1,3 +1,31 @@
+#### 2017-06-29
+  1. Enhancement: in addition to [fasta format](https://github.com/quwubin/MFEprimer/wiki/Fasta-Format), input primers now supports sequence-only format. **MFEprimer will add an unique primer name like "p1, p2, etc." to name each primer sequence.**
+
+    Input format 1: fasta format. The main purpose of this format is to help users to name each primers. 
+    The characters after ">" is the name of this fasta record.
+
+    >Seq1
+    CTACAACCCCACCACGTACC
+    >Seq2
+    CGTTACACACTTTGCGGCAA
+  
+
+    Input format 2: sequence-only format
+
+    CTACAACCCCACCACGTACC
+    CGTTACACACTTTGCGGCAA
+
+    Hybrid formats are also worked now.
+  
+    >Seq1
+    CTACAACCCCACCACGTACC
+    >Seq2
+    CGTTACACACTTTGCGGCAA
+    CTTAAATAGGGACCTGTATGAATGGCTC
+    CCGAAATTTTTAATGCAGGTTTGGTAGT
+
+    
+
 #### 2017-06-28
   1. Enhancement: truncate the amplication name when it's too long to show on a page
 
