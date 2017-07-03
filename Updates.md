@@ -1,6 +1,7 @@
 #### 2017-07-03
   1. **Bug fixed**: degenerate primers can't recognize correctly.
   2. **Enhancement**: allow single primer sequence for quality check.
+  3. **Ehhancement**: show the dangerous amplicons count. [amplicons highlighted in red are the ones which have thermodynamics features close to the target amplicon and could be probably amplified in the PCR.]
 
 #### 2017-07-02
   1. **Bug fixed**: database count bug fixed
