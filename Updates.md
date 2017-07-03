@@ -1,3 +1,6 @@
+#### 2017-07-03
+  1. **Bug fixed**: degenerate primers can't recognize correctly.
+
 #### 2017-07-02
   1. **Bug fixed**: database count bug fixed
 
