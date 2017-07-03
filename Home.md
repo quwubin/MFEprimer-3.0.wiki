@@ -15,6 +15,11 @@ full-functional primer quality control (PrimerQC, maybe the new name) program.
 5. thermodynamics based hybridization analysis;
 6. core algorithm was rewritten with golang, which is fast and parallel.
 
+## Notes
+1. Checking quality of primers against 16S databases (e.g., Bacteria 16S, Fungal 28S and Archaea 16S) will consume tens of minutes, even for hours, please be patient.
+2. Register an account to help you manage your tasks, you won't miss or forget any tasks any more.
+    ![Manage tasks](https://ws2.sinaimg.cn/large/006tNc79ly1fh72i4s2zij31d60wudny.jpg)
+
 ## Support
 1. [iGeneTech Bioscience Co., Ltd.](www.igenetech.com)
 2. [Xiaolei Wang](mailto:xlwang@bmi.ac.cn) & [Dr. Dongsheng Zhao](mailto:dszhao@bmi.ac.cn)
