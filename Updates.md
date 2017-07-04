@@ -1,3 +1,6 @@
+#### 2017-07-04
+  1. **Bug fixed**: web page crashed when no amplicons found.
+
 #### 2017-07-03
   1. **Bug fixed**: degenerate primers can't recognize correctly.
   2. **Enhancement**: allow single primer sequence for quality check.
