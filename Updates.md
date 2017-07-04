@@ -1,5 +1,6 @@
 #### 2017-07-04
   1. **Bug fixed**: web page crashed when no amplicons found.
+  2. **New feature**: allowed mismatch at the 3' end, but exclude the first base at the 3' end. This feature will make MFEprimer more sensitively and accurately, the price is slow.
 
 #### 2017-07-03
   1. **Bug fixed**: degenerate primers can't recognize correctly.
