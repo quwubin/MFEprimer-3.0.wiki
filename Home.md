@@ -8,7 +8,7 @@ affecting success of PCR. So, for version 3.0, we expand the functions of MFEpri
 full-functional primer quality control (PrimerQC, maybe the new name) program.
 
 ## Features of v3.0
-1. genomewide specificity check;
+1. genomewide specificity check. Allowed mismatch at the 3' end, but exclude the first base at the 3' end. This feature will make MFEprimer more sensitively and accurately, the price is slow.
 2. new and fast dimer check algorithm;
 3. new and fast hairpin check algorithm;
 4. primers compatible check for multiplex PCR;
