@@ -1,11 +1,12 @@
 #### 2017-07-04
   1. **Bug fixed**: web page crashed when no amplicons found.
   2. **New feature**: allowed mismatch at the 3' end, but exclude the first base at the 3' end. This feature will make MFEprimer more sensitively and accurately, the price is slow.
+  3. **Security**: limit the product max size <= 50,000 bp.
 
 #### 2017-07-03
   1. **Bug fixed**: degenerate primers can't recognize correctly.
   2. **Enhancement**: allow single primer sequence for quality check.
-  3. **Ehhancement**: show the dangerous amplicons count. [amplicons highlighted in red are the ones which have thermodynamics features close to the target amplicon and could be probably amplified in the PCR.]
+  3. **Enhancement**: show the dangerous amplicons count. [amplicons highlighted in red are the ones which have thermodynamics features close to the target amplicon and could be probably amplified in the PCR.]
   4. **Bug fixed**: can't recognize lowercase primer sequences.
 
 #### 2017-07-02
