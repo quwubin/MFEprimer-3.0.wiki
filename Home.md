@@ -17,7 +17,7 @@ full-functional primer quality control (PrimerQC, maybe the new name) program.
 
 ## Notes
 1. Register an account to help you manage your tasks, you won't miss or forget any tasks any more.
-    ![Manage tasks](https://ws2.sinaimg.cn/large/006tNc79ly1fh72i4s2zij31d60wudny.jpg)
+    ![Manage tasks](https://github.com/quwubin/image/raw/master/MFEprimer/mfeprimer_3_task_management.png)
 2. Because of the highly similar of the 16S sequences, MFEprimer may report errors when checking quality of primers against 16S databases (e.g., Bacteria 16S, Fungal 28S and Archaea 16S).
 
 ## Support
