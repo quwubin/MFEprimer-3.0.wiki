@@ -15,6 +15,10 @@ full-functional primer quality control (PrimerQC, maybe the new name) program.
 5. thermodynamics based hybridization analysis;
 6. core algorithm was rewritten with golang, which is fast and parallel.
 
+## TODO
+1. Adjust parameters more sensitively for hairpins and dimers.
+2. Update the thermodynamics calculation for hairpins and dimers.
+
 ## Notes
 1. Register an account to help you manage your tasks, you won't miss or forget any tasks any more.
     ![Manage tasks](https://github.com/quwubin/image/raw/master/MFEprimer/mfeprimer_3_task_management.png)
