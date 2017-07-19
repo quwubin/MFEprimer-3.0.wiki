@@ -1,3 +1,6 @@
+#### 2017-07-19
+  1. **Bug fixed**: unusual bugs when calculating mismatch thermodynamics.
+
 #### 2017-07-12
   1. **Enhancement**: the function of combined databases is back. It is common to check primers against "genome + rna" at the same time to evaluate primers for gene expression. In theory, there is no limit on the databases for combination, if you have any ideas about database combination, please let me know.
 
